@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Oliver Warner, Full Stack Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F2A1F"/>
+      <stop offset="1" stop-color="#0B0F0D"/>
+    </linearGradient>
+    <radialGradient id="amber" cx="0" cy="0.55" r="0.45">
+      <stop offset="0" stop-color="#B08D57" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#B08D57" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sage" cx="1" cy="0.4" r="0.45">
+      <stop offset="0" stop-color="#8CA98C" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8CA98C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="260" rx="16" fill="url(#amber)"/>
+  <rect width="900" height="260" rx="16" fill="url(#sage)"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="122" font-size="46" font-weight="700" fill="#D9C7A3">Oliver Warner</text>
+    <text x="450" y="164" font-size="20" fill="#8CA98C" letter-spacing="1">Full Stack Software Engineer</text>
+  </g>
+  <!-- palette pills -->
+  <g stroke="#3E5A3F" stroke-width="1">
+    <rect x="366" y="196" width="24" height="10" rx="5" fill="#0B0F0D"/>
+    <rect x="394" y="196" width="24" height="10" rx="5" fill="#1F2A1F"/>
+    <rect x="422" y="196" width="24" height="10" rx="5" fill="#3E5A3F"/>
+    <rect x="450" y="196" width="24" height="10" rx="5" fill="#8CA98C"/>
+    <rect x="478" y="196" width="24" height="10" rx="5" fill="#D9C7A3"/>
+    <rect x="506" y="196" width="24" height="10" rx="5" fill="#B08D57"/>
+  </g>
+</svg>
